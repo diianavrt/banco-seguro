@@ -22,4 +22,8 @@ public class Usuario {
         this.correo = correo;
         this.passwordHash = passwordHash;
     }
+    public String getPasswordHash() { return passwordHash; }
+    public boolean estaBloqueado() { return intentosFallidos >= 5; }
+    public void registrarFallo() { intentosFallidos++; }
+    public void reiniciarIntentos() { intentosFallidos = 0; }
 }
