@@ -16,4 +16,10 @@ public class Usuario {
 
     private String rol = "CLIENTE";
     private int intentosFallidos = 0;
+    protected Usuario() {}
+
+    public Usuario(String correo, String passwordHash) {
+        this.correo = correo;
+        this.passwordHash = passwordHash;
+    }
 }
